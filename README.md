@@ -3,6 +3,7 @@
 [![NuGet](https://img.shields.io/nuget/v/neXn.SteamController2026.SDL3?style=flat-square&logo=nuget&label=NuGet)](https://www.nuget.org/packages/neXn.SteamController2026.SDL3)
 [![NuGet Downloads](https://img.shields.io/nuget/dt/neXn.SteamController2026.SDL3?style=flat-square&logo=nuget&label=Downloads)](https://www.nuget.org/packages/neXn.SteamController2026.SDL3)
 ![.NET](https://img.shields.io/badge/.NET-10.0-512BD4?style=flat-square&logo=dotnet)
+![.NET](https://img.shields.io/badge/.NET-11.0-512BD4?style=flat-square&logo=dotnet)
 ![C#](https://img.shields.io/badge/C%23-12-512BD4?style=flat-square&logo=csharp)
 ![SDL3](https://img.shields.io/badge/SDL-3-0A84FF?style=flat-square)
 [![License](https://img.shields.io/github/license/spreedated/SteamController2026.SDL3?style=flat-square)](https://github.com/spreedated/SteamController2026.SDL3/blob/main/LICENSE)
